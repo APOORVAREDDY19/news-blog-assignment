@@ -1,0 +1,165 @@
+
+
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+
+.site-header {
+    background-color: #ffffff; 
+    text-align: center;
+    padding: 10px 0;
+    border-bottom: 5px solid #CE181E; 
+}
+
+
+.site-header img {
+    max-width: 200px; 
+    height: auto;
+}
+
+.main-nav {
+    background-color: #333;
+    overflow: hidden;
+}
+
+.main-nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.main-nav li {
+    display: inline-block;
+}
+
+.main-nav a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.main-nav a:hover {
+    background-color: #CE181E;
+}
+
+/* --- 3. Main Content Layout (using Flexbox) --- */
+.content-area {
+    display: flex;
+    gap: 30px; /* Creates space between main content and sidebar */
+    margin-top: 20px;
+}
+
+main {
+    flex: 3; /* Main content takes 3 parts of the available space */
+}
+
+aside {
+    flex: 1; 
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+
+.article-card {
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    margin-bottom: 25px;
+    overflow: hidden; 
+}
+
+.article-content {
+    padding: 20px;
+}
+
+.article-content h2 {
+    margin-top: 0;
+    color: #CE181E;
+}
+
+.article-meta {
+    font-size: 0.9em;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.read-more-btn {
+    display: inline-block;
+    background-color: #333;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.read-more-btn:hover {
+    background-color: #CE181E;
+}
+
+
+.sidebar-widget {
+    margin-bottom: 20px;
+}
+
+.sidebar-widget h3 {
+    border-bottom: 2px solid #f0f0f0;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+.sidebar-widget ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.sidebar-widget li {
+    margin-bottom: 10px;
+}
+
+.sidebar-widget a {
+    text-decoration: none;
+    color: #CE181E;
+}
+
+.sidebar-widget a:hover {
+    text-decoration: underline;
+}
+
+
+.site-footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+
+@media (max-width: 768px) {
+    .content-area {
+        flex-direction: column; 
+
+    .main-nav li {
+        display: block; 
+    }
+}
+}
